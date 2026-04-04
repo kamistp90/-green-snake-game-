@@ -18,8 +18,6 @@ A simple and fun Snake Game built using HTML5 Canvas.
 - CSS3
 - JavaScript
 
-## 📸 Screenshot
-(Add your game screenshot here)
 
 ## 📌 Future Improvements
 - Add sound effects
